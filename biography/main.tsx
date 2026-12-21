@@ -55,7 +55,7 @@ function Portfolio(){
 <h1>Dev Gokha<span>.</span></h1>
 <h2 className="roles">AI Engineer <span>&amp; Software Developer</span></h2>
 <p>I build AI assistants that search documents and route questions to tools. I also develop Python backends for inspection robots that stream video and sensor data.</p>
-<a className="cta" href="#work">View projects &darr;</a><a className="secondary" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">LinkedIn &nearr;</a></div>
+<a className="cta" href="#work">View projects &darr;</a><a className="secondary" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">LinkedIn ↗</a></div>
 <div className="art" aria-hidden="true">
 <svg viewBox="0 0 460 410" fill="none" stroke="currentColor">
 <defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#c6cee3" stroke="none"/></pattern></defs>
