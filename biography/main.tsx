@@ -33,6 +33,12 @@ function RoutingDemo(){
   </aside>
 }
 
+function ExternalArrow(){
+  return <svg aria-hidden="true" viewBox="0 0 16 16" style={{display:'inline-block',width:'0.9em',height:'0.9em',verticalAlign:'-0.08em'}} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M3 13 13 3M4 3h9v9"/>
+  </svg>
+}
+
 function Portfolio(){
   const [filter,setFilter] = useState<Category>('All')
   useEffect(()=>{
@@ -55,7 +61,7 @@ function Portfolio(){
 <h1>Dev Gokha<span>.</span></h1>
 <h2 className="roles">AI Engineer <span>&amp; Software Developer</span></h2>
 <p>I build AI assistants that search documents and route questions to tools. I also develop Python backends for inspection robots that stream video and sensor data.</p>
-<a className="cta" href="#work">View projects &darr;</a><a className="secondary" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">LinkedIn ↗</a></div>
+<a className="cta" href="#work">View projects &darr;</a><a className="secondary" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">LinkedIn <ExternalArrow/></a></div>
 <div className="art" aria-hidden="true">
 <svg viewBox="0 0 460 410" fill="none" stroke="currentColor">
 <defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#c6cee3" stroke="none"/></pattern></defs>
@@ -96,7 +102,7 @@ LangGraph &middot; Hybrid search &middot; AWS</div>
 <a href="mailto:devgokha434@gmail.com"><small>Email</small>devgokha434@gmail.com</a>
 </address>
 
-<a className="cta" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">Connect on LinkedIn ↗</a> <a href="#home">Back to top ↑</a></footer>
+<a className="cta" href="https://www.linkedin.com/in/dev-gokha-44ba90260/">Connect on LinkedIn <ExternalArrow/></a> <a href="#home">Back to top ↑</a></footer>
 </main>
 </>
 }
