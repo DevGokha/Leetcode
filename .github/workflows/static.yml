@@ -12,21 +12,31 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the React portfolio
+        working-directory: biography
+        run: |
+          npm install --no-audit --no-fund
+          npm run check
+          npm run build
+          grep -q 'Enterprise HR Assistant' dist/portfolio.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: biography/dist
   deploy:
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - name: Stage the compiled portfolio only
-        run: |
-          mkdir site
-          cp biography/index.html biography/portfolio.css biography/portfolio.js site/
-          grep -q 'Enterprise HR Assistant' site/portfolio.js
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deployment
         uses: actions/deploy-pages@v4
